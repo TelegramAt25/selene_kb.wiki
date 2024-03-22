@@ -1,0 +1,1 @@
+welcome to selene_kb, a knowledge base for the Redmi 10 phone and its spinoff
