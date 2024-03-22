@@ -65,16 +65,21 @@ fastboot reboot
 5. On your phone, now in custom recovery, follow these sequence
 
     - on TWRP
+
         Install - Install image - the stock boot image - choose Boot - Swipe to flash
+
         back
+
         Install - the recovery image you copied in step 1 - choose Install recovery ramdisk - Swipe to flash
+
         back
     
-    Other TWRP forks also follows roufhly the same procedure
+    Other TWRP forks also follows roughly the same procedure
 
 6. Profit
 
     After step 5, you can test the recovery by rebooting to recovery and rebooting to system,
+
     if it boots, that means you got a successful installation
 
 ### Tapin Recovery Installer
