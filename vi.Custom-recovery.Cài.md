@@ -2,9 +2,9 @@ Hướng dẫn cài recovery
 
 RVendor với SVendor chung cách cài, nhưng phải dùng bản recovery khác nhau, để ý kĩ trước khi cài
 
-### platform-tools
+# platform-tools
 
-#### Chuẩn bị
+### Chuẩn bị
 
 - PC / laptop / gì chạy được là được
 
@@ -14,13 +14,13 @@ RVendor với SVendor chung cách cài, nhưng phải dùng bản recovery khác
 
 - Máy đã unlock bootloader
 
-- Thẻ nhớ hoặc USB OTG (không cần "cũng được, nhưng sẽ phức tạp hơn)
+- Thẻ nhớ hoặc USB OTG (không cần "cũng được", nhưng sẽ phức tạp hơn)
 
 - Một cọng dây sạc ổn
 
-#### Các bước
+### Các bước
 
-1. Lấy vài thứ cần thiết
+1. Lấy các tệp cần thiết
 
     - Bản recovery bạn muốn cài
         - Có thể tìm trong [Tổng hợp](vi.Custom-recovery.Tổng-hợp)
@@ -47,7 +47,7 @@ RVendor với SVendor chung cách cài, nhưng phải dùng bản recovery khác
     - Dùng ADB
         1. Bật ADB trên điện thoại lên
         2. Mở command prompt / terminal, gõ  `adb reboot bootloader`  rồi nhấn Enter
-        3. Đợi nó lên logo FASTBOOT
+        3. Đợi máy lên logo FASTBOOT
 
 4. Trên máy tính, mở command prompt / terminal, chạy các lệnh sau
 
@@ -87,6 +87,6 @@ fastboot reboot
 
     Nếu bạn về được Android thì chúc mừng, bạn đã cài thành công
 
-### Tapin Recovery Installer
+# Tapin Recovery Installer
 
     to be added
