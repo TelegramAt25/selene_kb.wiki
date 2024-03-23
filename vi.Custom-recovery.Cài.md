@@ -33,7 +33,7 @@ RVendor với SVendor chung cách cài, nhưng phải dùng bản recovery khác
 
     Copy bản recovery với boot image ra thẻ nhớ hoặc USB OTG 
 
-2. [Cài platform-tools](en.Tools.platform_tools#installation)
+2. [Cài platform-tools](vi.Tools.platform_tools#cài đặt)
 
 3. Đưa máy về chế độ fastboot
 
