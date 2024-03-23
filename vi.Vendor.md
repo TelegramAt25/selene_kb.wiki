@@ -12,7 +12,9 @@ phần lớn ROM AOSP đều dùng vendor này
 
 - cũ, "ổn định"
 - kernel mã nguồn mở
+
     (bây giờ) chi có vendor này có custom kernel
+
 - dev tương đối "sống"
 
 ### vấn đề chung

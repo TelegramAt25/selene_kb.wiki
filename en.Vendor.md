@@ -12,7 +12,9 @@ most custom AOSP ROM are currently based on this
 
 - old, "stable"
 - has its kernel open sourced
-    consequently, custom kernels are only compatible for this vendor
+
+    consequently, custom kernels are only compatible for this vendor, for now
+
 - a somewhat active development scene
 
 ### common issues
