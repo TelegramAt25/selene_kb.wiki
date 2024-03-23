@@ -25,26 +25,26 @@ A list of most known custom recovery built for this thing
     - [TWRP 3.7.0 A11](https://t.me/fukiamimir/34)
 
     Các lỗi chung:
-    - Decryption doesn't work at all
-    - Might take a while to boot
+    - Không vào được bộ nhớ trong.
+    - Khởi động chậm
 
 - của TillYourTearGoes
 
     - [OrangeFox R11.1 A12](https://t.me/till_my_device_goes/13)
 
-    Known issues:
-    - Decryption only work on AOSP A12+ ROMs
-    - Might take a while to boot if storage is full
-    - Might not boot due to wrong boot control HAL version
+    Các lỗi chung:
+    - Chỉ vào được bộ nhớ trong đối với ROM chạy Android 12 và mới hơn.
+    - Khởi động lâu nếu bộ nhớ đầy.
+    - Có thể không khởi động vì sai phiên bản của bộ điều khiển khởi động HAL.
 
 - của Hasan
 
     - [PBRP A12](https://t.me/redmi10turkeyupdates/28)
 
-    Known issues:
-    - Decryption only work on AOSP A12+ ROMs
-    - Might take a while to boot if storage is full
-    - Might not boot due to wrong boot control HAL version
+    Các lỗi chung:
+    - Chỉ vào được bộ nhớ trong đối với ROM chạy Android 12 và mới hơn.
+    - Khởi động lâu nếu bộ nhớ đầy.
+    - Có thể không khởi động vì sai phiên bản của bộ điều khiển khởi động HAL.
 
 ### SVendor
 
@@ -52,9 +52,9 @@ A list of most known custom recovery built for this thing
 
     - [TWRP 3.6.2](https://t.me/R10ID_Update/263)
 
-    Known issues:
-    - Decryption doesn't work on AOSP ROMs
-    - Hang in splash (dead) when flashed to ramdisk on MIUI ROMs
+    Các lỗi chung:
+    - Không vào được bộ nhớ trong khi sử dụng ROM AOSP.
+    - Kẹt ở màn hình khởi động (ngỏm?) nếu cài vào ramdisk của ROM MIUI.
 
 - của fukiame
 
@@ -62,15 +62,15 @@ A list of most known custom recovery built for this thing
     - [OrangeFox R11.1 A12](https://t.me/fukiannouncements/101)
 
     Các lỗi chung:
-    - Decryption only works on MIUI
-    - Hang in splash (dead) when flashed to ramdisk on AOSP ROMs
+    - Chỉ vào được bộ nhớ trong khi dùng ROM MIUI.
+    - Kẹt ở màn hình khởi động (ngỏm?) nếu cài vào ramdisk của ROM AOSP.
 
 - của TillYourTearGoes
 
-    - to be added
+    - sex theem
 
 - của Hasan
 
     - [PBRP](https://t.me/Redmi10_Community/149632)
 
-    Known issues: so far, none (?)
+    Các lỗi chung: cho đến hiện tại, **chắc là** không có(?)
