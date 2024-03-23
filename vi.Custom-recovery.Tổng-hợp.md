@@ -1,6 +1,6 @@
 A list of most known custom recovery built for this thing
 
-# RVendor
+# R vendor  [(?)](vi.Vendor#r-vendor)
 
 ### của yazidkucrit
 
@@ -46,7 +46,7 @@ Các lỗi chung:
 - Khởi động lâu nếu bộ nhớ đầy.
 - Có thể không khởi động vì lệch phiên bản boot control HAL.
 
-# SVendor
+# S vendor  [(?)](vi.Vendor#S-vendor)
 
 ### của yazidkucrit
 
