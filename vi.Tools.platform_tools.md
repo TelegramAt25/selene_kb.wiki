@@ -18,9 +18,9 @@ Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 scoop install adb
 ```
 
-- manually
+- thủ công
 
-    to be added
+    luoiwf dungf, luoiwf theem
 
 ### trên Linux
 
