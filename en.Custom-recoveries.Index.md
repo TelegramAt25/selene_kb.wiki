@@ -1,6 +1,6 @@
 A list of most known custom recovery built for this thing
 
-# RVendor
+# R vendor  [(?)](en.Vendor#r-vendor)
 
 ### by yazidkucrit
 
@@ -46,7 +46,7 @@ Known issues:
 - Might take a while to boot if storage is full
 - Might not boot due to wrong boot control HAL version
 
-# SVendor
+# S vendor  [(?)](en.Vendor#S-vendor)
 
 ### by yazidkucrit
 
