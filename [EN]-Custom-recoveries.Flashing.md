@@ -74,7 +74,7 @@ fastboot reboot
 
         back
     
-    Other TWRP forks also follows roughly the same procedure
+    Other TWRP forks (OrangeFox, PBRP, SHRP) also follows roughly the same procedure
 
 6. Profit
 
