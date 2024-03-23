@@ -5,6 +5,7 @@
 #### on Windows
 
 - with [Scoop](https://scoop.sh/)
+
     Open `PowerShell` and execute the following commands
 ```pwsh
 # note that the text behind the # symbols are just comments, you don't need to type them
@@ -18,6 +19,7 @@ scoop install adb
 ```
 
 - manually
+
     to be added
 
 #### on Linux
