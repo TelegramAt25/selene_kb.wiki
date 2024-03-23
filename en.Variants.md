@@ -3,6 +3,7 @@ Variants of this device
 # [Redmi 10](https://m.gsmarena.com/xiaomi_redmi_10-11060.php)
 
 | Codename      | selene  |
+| ------------- | ------- |
 | Internal name | K19A    |
 
 ### Known model names
@@ -21,6 +22,7 @@ None
 # [Redmi 10 Prime](https://m.gsmarena.com/xiaomi_redmi_10_prime-11079.php)
 
 | Codename      | selene  |
+| ------------- | ------- |
 | Internal name | K19B    |
 | Exclusive to  | India   |
 
@@ -39,6 +41,7 @@ None
 # [Redmi 10 (NFC)](https://m.gsmarena.com/xiaomi_redmi_10-11060.php)
 
 | Codename      | eos     |
+| ------------- | ------- |
 | Internal name | K19D    |
 
 ### Known model names
@@ -56,6 +59,7 @@ None
 # [Redmi Note 11 4G](https://m.gsmarena.com/xiaomi_redmi_note_11_4g-11241.php)
 
 | Codename      | selenes |
+| ------------- | ------- |
 | Internal name | K19S    |
 | Exclusive to  | China   |
 
@@ -74,6 +78,7 @@ None
 # [Redmi 10 2022](https://m.gsmarena.com/xiaomi_redmi_10_2022-11357.php)
 
 | Codename      | selene   |
+| ------------- | -------- |
 | Internal name | K19S     |
 
 ### Known model names
@@ -93,6 +98,7 @@ None
 # [Redmi 10 Prime 2022](https://m.gsmarena.com/xiaomi_redmi_10_prime_2022-11519.php)
 
 | Codename      | selene   |
+| ------------- | -------- |
 | Internal name | K19T     |
 | Exclusive to  | India    |
 
@@ -113,6 +119,7 @@ None
 # [Redmi 10 2022 (NFC)](https://m.gsmarena.com/xiaomi_redmi_10_2022-11357.php)
 
 | Codename      | eos      |
+| ------------- | -------- |
 | Internal name | K19U     |
 
 ### Known model names
