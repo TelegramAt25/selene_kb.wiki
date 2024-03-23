@@ -1,8 +1,8 @@
 > [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) is a component for the Android SDK. It includes tools that interface with the Android platform, primarily `adb` and `fastboot`.
 
-### Installation
+# Installation
 
-#### on Windows
+### on Windows
 
 - with [Scoop](https://scoop.sh/)
 
@@ -22,7 +22,7 @@ scoop install adb
 
     to be added
 
-#### on Linux
+### on Linux
 
 refer to your distro's package manager, here only lists the most widely used ones
 
