@@ -1,6 +1,6 @@
 > [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) is a component for the Android SDK. It includes tools that interface with the Android platform, primarily `adb` and `fastboot`.
 
-# Cải đặt
+# Cài đặt
 
 ### trên Windows
 
