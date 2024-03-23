@@ -26,14 +26,14 @@ scoop install adb
 
 refer to your distro's package manager, here only lists the most widely used ones
 
-* Debian and its derivatives (Ubuntu, Linux Mint, Kali Linux, etc)
+- Debian and its derivatives (Ubuntu, Linux Mint, Kali Linux, etc)
 
 ```bash
 sudo apt update
 sudo apt install android-tools-adb android-tools-fastboot
 ```
 
-* Arch Linux and its derivatives (Manjaro, EndeavourOS, Parabola, etc)
+- Arch Linux and its derivatives (Manjaro, EndeavourOS, Parabola, etc)
 
 ```bash
 sudo pacman -Syu

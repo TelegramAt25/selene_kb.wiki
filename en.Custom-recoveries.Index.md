@@ -2,7 +2,7 @@ A list of most known custom recovery built for this thing
 
 ### RVendor
 
-* by yazidkucrit
+- by yazidkucrit
 
     - [TWRP 3.6.2](https://t.me/R10ID_Update/355) 
     - [OrangeFox R11](https://t.me/R10ID_Update/61)
@@ -11,7 +11,7 @@ A list of most known custom recovery built for this thing
     - Decryption doesn't work on AOSP A12+ ROMs
     - Does not boot on devices with FTS screen by default
 
-* by Mikazuu
+- by Mikazuu
 
     - [PBRP 3.2.0](https://t.me/R10ID_Update/389)
 
@@ -19,7 +19,7 @@ A list of most known custom recovery built for this thing
     - Decryption doesn't work on AOSP A12+ ROMs
     - Does not boot on devices with FTS screen by default
 
-* by fukiame
+- by fukiame
 
     - [SHRP 3.2](https://t.me/fukiannouncements/32)
     - [TWRP 3.7.0 A11](https://t.me/fukiamimir/34)
@@ -28,7 +28,7 @@ A list of most known custom recovery built for this thing
     - Decryption doesn't work at all
     - Might take a while to boot
 
-* by TillYourTearGoes
+- by TillYourTearGoes
 
     - [OrangeFox R11.1 A12](https://t.me/till_my_device_goes/13)
 
@@ -37,7 +37,7 @@ A list of most known custom recovery built for this thing
     - Might take a while to boot if storage is full
     - Might not boot due to wrong boot control HAL version
 
-* by Hasan
+- by Hasan
 
     - [PBRP A12](https://t.me/redmi10turkeyupdates/28)
 
@@ -48,7 +48,7 @@ A list of most known custom recovery built for this thing
 
 ### SVendor
 
-* by yazidkucrit
+- by yazidkucrit
 
     - [TWRP 3.6.2](https://t.me/R10ID_Update/263)
 
@@ -56,7 +56,7 @@ A list of most known custom recovery built for this thing
     - Decryption doesn't work on AOSP ROMs
     - Hang in splash (dead) when flashed to ramdisk on MIUI ROMs
 
-* by fukiame
+- by fukiame
 
     - [TWRP 3.7.0](https://t.me/fukiannouncements/4)
     - [OrangeFox R11.1 A12](https://t.me/fukiannouncements/101)
@@ -65,11 +65,11 @@ A list of most known custom recovery built for this thing
     - Decryption only works on MIUI
     - Hang in splash (dead) when flashed to ramdisk on AOSP ROMs
 
-* by TillYourTearGoes
+- by TillYourTearGoes
 
     - to be added
 
-* by Hasan
+- by Hasan
 
     - [PBRP](https://t.me/Redmi10_Community/149632)
 
