@@ -23,7 +23,7 @@ This process is the same across RVendor and SVendor, though the actual recovery 
 1. Grab the following things
 
     - The recovery version you want to install
-        - You can grab one from the [Index](en.Custom-recoveries.Index.md)
+        - You can grab one from the [Index](en.Custom-recoveries.Index)
 
     - The boot image of the current ROM
         - For MIUI, you can grab one from the [selene_bootimg Telegram channel](https://t.me/selene_bootimg)
@@ -33,7 +33,7 @@ This process is the same across RVendor and SVendor, though the actual recovery 
 
     Copy the recovery image and stock boot image to your device's SD Card or USB OTG
 
-2. [Install platform-tools](en.Tools.platform_tools.md#installation)
+2. [Install platform-tools](en.Tools.platform_tools#installation)
 
 3. Put your device into fastboot mode
 
