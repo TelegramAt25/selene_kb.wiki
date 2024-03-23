@@ -2,9 +2,9 @@ Flashing guide(s)
 
 This process is the same across RVendor and SVendor, though the actual recovery used differs
 
-### platform-tools
+# platform-tools
 
-#### Requirements
+### Requirements
 
 - A functional PC / laptop / whatever
 
@@ -18,7 +18,7 @@ This process is the same across RVendor and SVendor, though the actual recovery 
 
 - A decent USB cable
 
-#### Steps
+### Steps
 
 1. Grab the following things
 
@@ -87,6 +87,6 @@ fastboot reboot
 
     if it boots, that means you got a successful installation
 
-### Tapin Recovery Installer
+# Tapin Recovery Installer
 
     to be added
