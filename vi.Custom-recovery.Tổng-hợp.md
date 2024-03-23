@@ -33,9 +33,9 @@ A list of most known custom recovery built for this thing
     - [OrangeFox R11.1 A12](https://t.me/till_my_device_goes/13)
 
     Các lỗi chung:
-    - Chỉ vào được bộ nhớ trong đối với ROM chạy Android 12 và mới hơn.
+    - Chỉ vào được bộ nhớ trong đối với ROM AOSP Android 12 và mới hơn.
     - Khởi động lâu nếu bộ nhớ đầy.
-    - Có thể không khởi động vì sai phiên bản của bộ điều khiển khởi động HAL.
+    - Có thể không khởi động vì lệch phiên bản boot control HAL.
 
 - của Hasan
 
@@ -44,7 +44,7 @@ A list of most known custom recovery built for this thing
     Các lỗi chung:
     - Chỉ vào được bộ nhớ trong đối với ROM chạy Android 12 và mới hơn.
     - Khởi động lâu nếu bộ nhớ đầy.
-    - Có thể không khởi động vì sai phiên bản của bộ điều khiển khởi động HAL.
+    - Có thể không khởi động vì lệch phiên bản boot control HAL.
 
 ### SVendor
 
@@ -54,7 +54,7 @@ A list of most known custom recovery built for this thing
 
     Các lỗi chung:
     - Không vào được bộ nhớ trong khi sử dụng ROM AOSP.
-    - Kẹt ở màn hình khởi động (ngỏm?) nếu cài vào ramdisk của ROM MIUI.
+    - Kẹt ở logo TWRP nếu cài vào ramdisk của ROM MIUI.
 
 - của fukiame
 
@@ -63,7 +63,7 @@ A list of most known custom recovery built for this thing
 
     Các lỗi chung:
     - Chỉ vào được bộ nhớ trong khi dùng ROM MIUI.
-    - Kẹt ở màn hình khởi động (ngỏm?) nếu cài vào ramdisk của ROM AOSP.
+    - Kẹt ở logo của nếu cài vào ramdisk của ROM AOSP.
 
 - của TillYourTearGoes
 
@@ -73,4 +73,4 @@ A list of most known custom recovery built for this thing
 
     - [PBRP](https://t.me/Redmi10_Community/149632)
 
-    Các lỗi chung: cho đến hiện tại, **chắc là** không có(?)
+    Các lỗi chung: cho đến hiện tại, **chắc là** không có (?)
