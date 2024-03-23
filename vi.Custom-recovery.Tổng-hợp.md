@@ -1,4 +1,4 @@
-A list of most known custom recovery built for this thing
+Danh sách hầu hết các bản custom recovery cho con máy này
 
 # R vendor  [(?)](vi.Vendor#r-vendor)
 
