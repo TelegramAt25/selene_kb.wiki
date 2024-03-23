@@ -1,5 +1,5 @@
 # Custom recoveries
 
-* Index
+* [Index](en.Custom-recoveries.Index.md)
 
-* Flashing
+* [Flashing](en.Custom-recoveries.Flashing.md)
