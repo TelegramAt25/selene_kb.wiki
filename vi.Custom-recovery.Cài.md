@@ -57,7 +57,7 @@ RVendor với SVendor chung cách cài, nhưng phải dùng bản recovery khác
 # cũng có thể kéo thả tệp img vào cửa sổ, để nó tự điền đủ
 
 # tắt verified boot
-fastboot flash --disable-verification --disable-verity flash vbmeta vbmeta.img
+fastboot flash --disable-verification --disable-verity vbmeta vbmeta.img
 
 # flash recovery
 fastboot flash boot recovery.img

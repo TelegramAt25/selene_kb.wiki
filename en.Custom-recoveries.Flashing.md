@@ -57,7 +57,7 @@ This process is the same across RVendor and SVendor, though the actual recovery 
 # you can also drag and drop the file to the command prompt and it would automaticay insert the name for you
 
 # disable verified boot
-fastboot flash --disable-verification --disable-verity flash vbmeta vbmeta.img
+fastboot flash --disable-verification --disable-verity vbmeta vbmeta.img
 
 # flash the recovery
 fastboot flash boot recovery.img
