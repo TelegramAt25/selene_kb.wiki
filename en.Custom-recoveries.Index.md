@@ -39,11 +39,21 @@ Known issues:
 
 ### by Hasan
 
-- [PBRP A12](https://t.me/redmi10turkeyupdates/28)
+- [Official PBRP A12](https://sourceforge.net/projects/pbrp/files/selene/)
 
 Known issues:
 - Decryption only work on AOSP A12+ ROMs
 - Might take a while to boot if storage is full
+- Might not boot due to wrong boot control HAL version
+
+### by TelegramAt25 "team" (TillYourTearGoes & fukiame)
+
+- [OrangeFox 11.1 A12](https://t.me/fukiannouncements/755)
+- [TWRP 3.7.1 A12](https://t.me/fukiannouncements/751)
+
+Known issues:
+- Decryption only work on AOSP A12+ ROMs
+- Decryption sometimes fail and bootloop (due to skipping fsck on boot)
 - Might not boot due to wrong boot control HAL version
 
 # S vendor  [(?)](en.Vendor#S-vendor)
